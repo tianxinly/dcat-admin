@@ -1,0 +1,46 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1B24"/>
+      <stop offset="0.52" stop-color="#12344A"/>
+      <stop offset="1" stop-color="#0B2A3A"/>
+    </linearGradient>
+    <radialGradient id="glow-amber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 180) rotate(120) scale(520 420)">
+      <stop offset="0" stop-color="#F6C87A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F6C87A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 640) rotate(-10) scale(620 520)">
+      <stop offset="0" stop-color="#58D1C9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#58D1C9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7CE2DA" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#7CE2DA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7CE2DA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow-amber)"/>
+  <rect width="1600" height="900" fill="url(#glow-teal)"/>
+  <g opacity="0.7">
+    <path d="M-40 230C220 140 540 140 820 230C1100 320 1360 320 1660 240" stroke="#8DE4DC" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M-80 320C220 210 560 220 880 320C1200 420 1440 420 1700 330" stroke="#F6C87A" stroke-opacity="0.28" stroke-width="2"/>
+  </g>
+  <g opacity="0.75">
+    <circle cx="1220" cy="210" r="110" stroke="#F6C87A" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="1220" cy="210" r="200" stroke="#F6C87A" stroke-opacity="0.2" stroke-width="1.5"/>
+    <circle cx="340" cy="650" r="140" stroke="#7CE2DA" stroke-opacity="0.28" stroke-width="2"/>
+  </g>
+  <g opacity="0.5">
+    <rect x="520" y="80" width="760" height="2" fill="url(#beam)"/>
+    <rect x="240" y="760" width="860" height="2" fill="url(#beam)"/>
+  </g>
+  <g opacity="0.6">
+    <path d="M980 560L1240 460L1400 520" stroke="#9AE6DE" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M200 420L380 360L560 420" stroke="#F6C87A" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+</svg>

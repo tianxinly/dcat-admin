@@ -1,0 +1,14 @@
+includes:
+  - phpstan-baseline.neon
+
+parameters:
+  level: 0
+  paths:
+    - src
+
+  bootstrapFiles:
+    - vendor/autoload.php
+
+  # Disable parallel analysis in restricted sandboxes where binding a TCP server is not permitted.
+  parallel:
+    maximumNumberOfProcesses: 0

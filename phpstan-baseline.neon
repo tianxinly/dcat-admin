@@ -1,0 +1,351 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Actions/Action.php
+
+		-
+			message: "#^Result of static method Dcat\\\\Admin\\\\Admin\\:\\:script\\(\\) \\(void\\) is used\\.$#"
+			count: 1
+			path: src/Admin.php
+
+		-
+			message: "#^Call to static method forceScheme\\(\\) on an unknown class URL\\.$#"
+			count: 1
+			path: src/AdminServiceProvider.php
+
+		-
+			message: "#^Class Admin not found\\.$#"
+			count: 1
+			path: src/AdminServiceProvider.php
+
+		-
+			message: "#^Call to static method getSchemaBuilder\\(\\) on an unknown class DB\\.$#"
+			count: 1
+			path: src/Console/ExportSeedCommand.php
+
+		-
+			message: "#^Call to static method table\\(\\) on an unknown class DB\\.$#"
+			count: 1
+			path: src/Console/ExportSeedCommand.php
+
+		-
+			message: "#^Instantiated class League\\\\Flysystem\\\\Adapter\\\\Local not found\\.$#"
+			count: 2
+			path: src/Console/PublishCommand.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Extend\\\\ServiceProvider\\:\\:getLogoBase64\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Extend/ServiceProvider.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Extend\\\\Setting\\:\\:title\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Extend/Setting.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Form\\:\\:deleteFileWhenCreating\\(\\) should return Illuminate\\\\Http\\\\JsonResponse but return statement is missing\\.$#"
+			count: 1
+			path: src/Form.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Form\\:\\:handleOrderable\\(\\) should return Symfony\\\\Component\\\\HttpFoundation\\\\Response but return statement is missing\\.$#"
+			count: 1
+			path: src/Form.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Form.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Form\\\\Builder\\:\\:pushField\\(\\) should return Illuminate\\\\Support\\\\Collection but return statement is missing\\.$#"
+			count: 1
+			path: src/Form/Builder.php
+
+		-
+			message: "#^Function captcha_src not found\\.$#"
+			count: 1
+			path: src/Form/Field/Captcha.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Form\\\\Field\\\\File\\:\\:getValidationErrors\\(\\) should return bool\\|Illuminate\\\\Support\\\\MessageBag but return statement is missing\\.$#"
+			count: 1
+			path: src/Form/Field/File.php
+
+		-
+			message: "#^Result of method Dcat\\\\Admin\\\\Form\\\\Field\\\\File\\:\\:destroy\\(\\) \\(void\\) is used\\.$#"
+			count: 2
+			path: src/Form/Field/File.php
+
+		-
+			message: "#^Call to static method make\\(\\) on an unknown class Intervention\\\\Image\\\\Facades\\\\Image\\.$#"
+			count: 1
+			path: src/Form/Field/Image.php
+
+		-
+			message: "#^Call to static method make\\(\\) on an unknown class Intervention\\\\Image\\\\ImageManagerStatic\\.$#"
+			count: 1
+			path: src/Form/Field/Image.php
+
+		-
+			message: "#^Parameter \\$constraint of anonymous function has invalid type Intervention\\\\Image\\\\Constraint\\.$#"
+			count: 1
+			path: src/Form/Field/Image.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Form\\\\Field\\\\Nullable\\:\\:render\\(\\) should return Illuminate\\\\Contracts\\\\View\\\\Factory\\|Illuminate\\\\View\\\\View\\|string but return statement is missing\\.$#"
+			count: 1
+			path: src/Form/Field/Nullable.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Grid.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\Column\\\\Filter\\:\\:render\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/Column/Filter.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Grid/Column/Filter.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\Displayers\\\\DropdownActions\\:\\:getDeleteLabel\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/Displayers/DropdownActions.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\Displayers\\\\DropdownActions\\:\\:getEditLabel\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/Displayers/DropdownActions.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\Displayers\\\\DropdownActions\\:\\:getQuickEditLabel\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/Displayers/DropdownActions.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\Displayers\\\\DropdownActions\\:\\:getViewLabel\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/Displayers/DropdownActions.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Grid\\\\Exporters\\\\AbstractExporter\\:\\:\\$modelQueries\\.$#"
+			count: 1
+			path: src/Grid/Exporters/AbstractExporter.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Grid/Exporters/AbstractExporter.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Grid\\\\FixColumns\\:\\:apply\\(\\) should return Closure but return statement is missing\\.$#"
+			count: 1
+			path: src/Grid/FixColumns.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Grid\\\\Model\\:\\:\\$model\\.$#"
+			count: 1
+			path: src/Grid/Model.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Http\\\\Controllers\\\\AuthController\\:\\:\\$password\\.$#"
+			count: 1
+			path: src/Http/Controllers/AuthController.php
+
+		-
+			message: "#^Access to undefined constant static\\(Dcat\\\\Admin\\\\Http\\\\Controllers\\\\AuthController\\)\\:\\:CURRENT_URL_NAME\\.$#"
+			count: 1
+			path: src/Http/Controllers/AuthController.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Http\\\\Controllers\\\\HandleFormController\\:\\:getField\\(\\) should return Dcat\\\\Admin\\\\Form\\\\Field\\\\File but return statement is missing\\.$#"
+			count: 1
+			path: src/Http/Controllers/HandleFormController.php
+
+		-
+			message: "#^Parameter \\$request of method Dcat\\\\Admin\\\\Http\\\\Controllers\\\\LogViewerController\\:\\:tail\\(\\) has invalid type Dcat\\\\Admin\\\\Http\\\\Controllers\\\\Request\\.$#"
+			count: 1
+			path: src/Http/Controllers/LogViewerController.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Http\\\\Controllers\\\\OperationLogController\\:\\:\\$user\\.$#"
+			count: 1
+			path: src/Http/Controllers/OperationLogController.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Http\\\\Controllers\\\\UserController\\:\\:\\$roles\\.$#"
+			count: 3
+			path: src/Http/Controllers/UserController.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Http/JsonResponse.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Http\\\\Repositories\\\\Extension\\:\\:delete\\(\\) should return bool\\|Dcat\\\\Admin\\\\Http\\\\JsonResponse\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/Http/Repositories/Extension.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Http\\\\Repositories\\\\Extension\\:\\:store\\(\\) should return bool\\|Dcat\\\\Admin\\\\Http\\\\JsonResponse\\|int but return statement is missing\\.$#"
+			count: 1
+			path: src/Http/Repositories/Extension.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Layout/Content.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 3
+			path: src/Models/Menu.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 3
+			path: src/Models/Permission.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Models/Role.php
+
+		-
+			message: "#^Class Dcat\\\\Laravel\\\\Database\\\\SoftDeletes not found\\.$#"
+			count: 1
+			path: src/Repositories/EloquentRepository.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Repositories\\\\EloquentRepository\\:\\:getOrderColumn\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Repositories/EloquentRepository.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Repositories\\\\EloquentRepository\\:\\:getParentColumn\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Repositories/EloquentRepository.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Repositories\\\\EloquentRepository\\:\\:getTitleColumn\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Repositories/EloquentRepository.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Repositories/EloquentRepository.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Repositories/Repository.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Scaffold\\\\LangCreator\\:\\:create\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Scaffold/LangCreator.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Show.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 2
+			path: src/Support/ComposerProperty.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Support\\\\DatabaseUpdater\\:\\:resolve\\(\\) should return object but return statement is missing\\.$#"
+			count: 1
+			path: src/Support/DatabaseUpdater.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Support/JavaScript.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Support/LazyRenderable.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Support/Setting.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Support\\\\WebUploader\\:\\:\\$_id\\.$#"
+			count: 5
+			path: src/Support/WebUploader.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Support\\\\WebUploader\\:\\:\\$chunk\\.$#"
+			count: 4
+			path: src/Support/WebUploader.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Support\\\\WebUploader\\:\\:\\$chunks\\.$#"
+			count: 6
+			path: src/Support/WebUploader.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Support\\\\WebUploader\\:\\:\\$file\\.$#"
+			count: 3
+			path: src/Support/WebUploader.php
+
+		-
+			message: "#^Access to an undefined property Dcat\\\\Admin\\\\Support\\\\WebUploader\\:\\:\\$upload_column\\.$#"
+			count: 3
+			path: src/Support/WebUploader.php
+
+		-
+			message: "#^Result of method Dcat\\\\Admin\\\\Tree\\:\\:disableCreateButton\\(\\) \\(void\\) is used\\.$#"
+			count: 1
+			path: src/Tree.php
+
+		-
+			message: "#^Result of method Dcat\\\\Admin\\\\Tree\\:\\:disableRefreshButton\\(\\) \\(void\\) is used\\.$#"
+			count: 1
+			path: src/Tree.php
+
+		-
+			message: "#^Result of method Dcat\\\\Admin\\\\Tree\\:\\:disableSaveButton\\(\\) \\(void\\) is used\\.$#"
+			count: 1
+			path: src/Tree.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Tree.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Widgets\\\\DialogForm\\:\\:render\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Widgets/DialogForm.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Widgets/Form.php
+
+		-
+			message: "#^Method Dcat\\\\Admin\\\\Widgets\\\\Tooltip\\:\\:render\\(\\) should return string but return statement is missing\\.$#"
+			count: 1
+			path: src/Widgets/Tooltip.php
+
+		-
+			message: "#^Unsafe usage of new static\\(\\)\\.$#"
+			count: 1
+			path: src/Widgets/Widget.php
