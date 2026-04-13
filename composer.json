@@ -1,6 +1,6 @@
 {
-    "name": "dcat/dcat-admin",
-    "description": "dcat admin",
+    "name": "tianxinly/dcat-admin",
+    "description": "Fork of dcat-admin for tianxinly",
     "type": "library",
     "keywords": [
         "dcat",
